@@ -1,16 +1,41 @@
-# glowie
+# Bloomera 
 
-A new Flutter project.
+Aplikasi mobile **Flutter** untuk mencatat koleksi skincare sekaligus melacak masa pakai produk setelah dibuka (**PAO / Period After Opening**), supaya tidak ada produk yang terpakai melewati tanggal kedaluwarsanya.
 
-## Getting Started
+> Proyek Ujian Tengah Praktikum (UTP) - Praktikum Mobile Programming
+> Opsi data: **Opsi 1 (Local Storage - Hive)**
 
-This project is a starting point for a Flutter application.
+## Fitur
+- Daftar produk dengan sisa hari dan progress bar berwarna (aman, segera habis, kedaluwarsa)
+- Filter berdasarkan kategori (Cleanser, Toner, Serum, Moisturizer, Sunscreen, Masker, Lainnya)
+- Tambah, edit, dan hapus produk
+- Estimasi tanggal habis dihitung otomatis dari tanggal buka dan masa PAO
+- Halaman detail dengan indikator sisa hari, kecocokan kulit, dan catatan
+- Data tersimpan permanen di perangkat (Hive)
 
-A few resources to get you started if this is your first Flutter project:
+## Halaman
+1. **Beranda** - daftar produk dan filter kategori
+2. **Detail Produk** - informasi lengkap, tombol edit dan hapus
+3. **Form Tambah / Edit Produk**
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Package
+- `hive` dan `hive_flutter` - Local Storage
+- `google_fonts` - font Quicksand
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Cara Menjalankan
+```
+flutter pub get
+flutter run
+```
+
+## Struktur Folder
+```
+lib/
+├── main.dart
+├── theme.dart
+├── models/product.dart
+├── services/product_store.dart
+├── pages/ (home_page, detail_page, form_page)
+├── widgets/ (product_card, pill_chip)
+└── utils/date_format.dart
+```
